@@ -1,0 +1,15 @@
+1. Download zip yang dikirimkan melalui WA
+
+2. extract Zip 
+
+3. buka xampp terlebih dahulu lalu hidupkan service apache, mysql
+
+4. buka project nya yang sudah di extract
+
+5. lalu ke browser buka localhost/phpmyadmin
+
+6. buat database baru dengan nama umkm_cashier
+
+7. ke project lagi buka terminal lalu jalankan command php artisan migrate:fresh --seed
+
+8. lalu setelah berhasil coba jalankan php artisan serve maka web sudah bisa digunakan
